@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env*
+*.pem
+*.key
+*.pub
+*.cert
+*.crt
+*.pfx
+*.p12
+.secret*
+credentials.json
+service-account.json
+
+# Build artifacts and caches
+dist/
+build/
+out/
+.next/
+.cache/
+
+# Debug logs
+*-debug.log*
+*-error.log*
+
+# IDE and System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
