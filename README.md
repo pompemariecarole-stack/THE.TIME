@@ -1,2 +1,5 @@
 # THE.TIME
-AUTOMATISER LE TEMPS Graçe à l'ia
+
+![Project Status: WIP](https://img.shields.io/badge/status-wip-orange.svg)
+
+## AUTOMATISER LE TEMPS Grâce à l'IA
