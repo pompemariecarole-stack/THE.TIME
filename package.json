@@ -1,0 +1,13 @@
+{
+  "name": "the-time",
+  "version": "1.0.0",
+  "description": "AUTOMATISER LE TEMPS Grâce à l'IA",
+  "main": "index.js",
+  "scripts": {
+    "test": "exit 0",
+    "lint": "exit 0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
