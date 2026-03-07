@@ -1,0 +1,12 @@
+{
+  "name": "the-time",
+  "version": "0.1.0",
+  "description": "AUTOMATISER LE TEMPS Grâce à l'IA",
+  "private": true,
+  "scripts": {
+    "test": "exit 0",
+    "lint": "exit 0",
+    "format": "exit 0",
+    "build": "exit 0"
+  }
+}
