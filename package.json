@@ -1,0 +1,19 @@
+{
+  "name": "the-time",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AUTOMATISER LE TEMPS Graçe à l'ia",
+  "scripts": {
+    "test": "exit 0",
+    "lint": "exit 0",
+    "format": "exit 0",
+    "build": "exit 0"
+  },
+  "keywords": [
+    "ai",
+    "time-management",
+    "automation"
+  ],
+  "author": "",
+  "license": "ISC"
+}
