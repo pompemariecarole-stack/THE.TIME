@@ -1,0 +1,28 @@
+# Environment variables
+.env*
+
+# Secrets and private keys
+*.pem
+*.key
+*.p12
+*.cert
+*.crt
+credentials.json
+
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+build/
+.next/
+out/
+
+# Debug logs
+*-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# System files
+.DS_Store
