@@ -1,0 +1,11 @@
+{
+  "name": "the-time",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "lint": "echo 'No linting configured yet'",
+    "test": "pnpm audit",
+    "format": "echo 'No formatting configured yet'",
+    "build": "echo 'No build configured yet'"
+  }
+}
