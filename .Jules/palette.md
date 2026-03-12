@@ -1,0 +1,3 @@
+## 2025-03-12 - README as UI and CI trade-offs
+**Learning:** In very early-stage repositories without a functional frontend, the README.md serves as the primary user interface. Fixing typos and improving information architecture (semantic headers, visual badges) provides a micro-UX win. However, adding placeholder CI configurations (like package.json with exit 0) is considered unnecessary boilerplate and should be avoided in favor of project cleanliness.
+**Action:** Prioritize linguistic and structural polish in READMEs when no application code is available, and avoid adding configuration files that don't serve a functional purpose.
