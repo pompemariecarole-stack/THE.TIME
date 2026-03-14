@@ -1,0 +1,12 @@
+{
+  "name": "the-time",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AUTOMATISER LE TEMPS Graçe à l'ia",
+  "scripts": {
+    "lint": "echo 'No linting required yet' && exit 0",
+    "test": "echo 'No tests required yet' && exit 0",
+    "build": "echo 'No build required yet' && exit 0",
+    "format": "echo 'No formatting required yet' && exit 0"
+  }
+}
