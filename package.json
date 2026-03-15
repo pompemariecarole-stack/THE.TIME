@@ -1,0 +1,14 @@
+{
+  "name": "the-time",
+  "version": "1.0.0",
+  "description": "AUTOMATISER LE TEMPS Graçe à l'ia",
+  "scripts": {
+    "lint": "echo 'No linting needed for documentation-only repo' && exit 0",
+    "test": "echo 'No tests needed for documentation-only repo' && exit 0",
+    "build": "echo 'No build needed for documentation-only repo' && exit 0",
+    "format": "echo 'No formatting needed for documentation-only repo' && exit 0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
