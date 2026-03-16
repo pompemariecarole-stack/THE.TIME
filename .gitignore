@@ -1,0 +1,30 @@
+# Dependency directories
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Secrets and credentials
+credentials.json
+*.pem
+*.key
+*.p12
+*.cert
+*.crt
+
+# Build artifacts
+dist/
+build/
+.next/
+out/
+target/
+
+# Logs
+*.log
+*-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
