@@ -1,0 +1,20 @@
+{
+  "name": "the-time",
+  "version": "0.1.0",
+  "description": "AUTOMATISER LE TEMPS Grâce à l'ia",
+  "private": true,
+  "scripts": {
+    "lint": "echo 'Linting skipped: no source files yet' && exit 0",
+    "test": "echo 'Testing skipped: no tests yet' && exit 0",
+    "format": "echo 'Formatting skipped: no source files yet' && exit 0",
+    "build": "echo 'Building skipped: no build process yet' && exit 0",
+    "audit": "pnpm audit"
+  },
+  "keywords": [
+    "ai",
+    "automation",
+    "time"
+  ],
+  "author": "",
+  "license": "ISC"
+}
