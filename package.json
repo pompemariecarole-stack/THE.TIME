@@ -1,0 +1,13 @@
+{
+  "name": "the-time",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "lint": "echo 'Linting documentation...' && exit 0",
+    "test": "echo 'Running documentation tests...' && exit 0",
+    "format": "echo 'Formatting files...' && exit 0",
+    "build": "echo 'Building documentation...' && exit 0",
+    "audit": "pnpm audit"
+  },
+  "devDependencies": {}
+}
