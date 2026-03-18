@@ -1,0 +1,20 @@
+{
+  "name": "the-time",
+  "version": "1.0.0",
+  "description": "AUTOMATISER LE TEMPS Grâce à l'IA",
+  "private": true,
+  "scripts": {
+    "test": "echo 'No tests yet' && exit 0",
+    "lint": "echo 'No lint rules yet' && exit 0",
+    "format": "echo 'No format rules yet' && exit 0",
+    "build": "echo 'No build script yet' && exit 0",
+    "audit": "pnpm audit"
+  },
+  "keywords": [
+    "ai",
+    "automation",
+    "time-management"
+  ],
+  "author": "",
+  "license": "ISC"
+}
