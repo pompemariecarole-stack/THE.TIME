@@ -1,0 +1,43 @@
+# Environment variables
+.env*
+!.env.example
+
+# Secrets and private keys
+*.pem
+*.key
+*.p12
+*.cert
+*.crt
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+
+# Credentials
+credentials.json
+.secrets/
+
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+build/
+.next/
+out/
+target/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Debug logs
+*-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
