@@ -1,0 +1,3 @@
+## 2026-03-24 - README as Primary UI and the "No Hallucination" Rule
+**Learning:** In repositories consisting only of a README.md, the documentation *is* the user interface. While Information Architecture (IA) improvements like Table of Contents are valid micro-UX enhancements, adding speculative feature descriptions (even if well-intentioned) can be flagged as "hallucination" by reviewers.
+**Action:** When improving a README-as-UI, focus strictly on linguistic fixes, semantic structure, and navigation enhancements. Avoid adding content about what the app *might* do unless it is clearly supported by existing code.
