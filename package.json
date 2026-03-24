@@ -1,0 +1,12 @@
+{
+  "name": "the-time",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "security:audit": "pnpm audit",
+    "lint": "exit 0",
+    "test": "exit 0",
+    "format": "exit 0",
+    "build": "exit 0"
+  }
+}
