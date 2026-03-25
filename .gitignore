@@ -1,0 +1,39 @@
+# Environment variables and secrets
+.env*
+!.env.example
+*.key
+*.pem
+*.cert
+*.crt
+*.p12
+credentials.json
+
+# Debug logs
+*-debug.log*
+
+# Node.js
+node_modules/
+dist/
+build/
+.next/
+out/
+.npm
+.pnpm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Go
+bin/
+pkg/
+
+# Java
+target/
+*.class
+
+# Misc
+.DS_Store
