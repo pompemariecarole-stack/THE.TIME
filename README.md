@@ -1,2 +1,3 @@
-# THE.TIME
-AUTOMATISER LE TEMPS Graçe à l'ia
+# 🕒 THE.TIME
+
+> ✨ AUTOMATISER LE TEMPS Grâce à l'IA
