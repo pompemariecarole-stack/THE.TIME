@@ -1,0 +1,30 @@
+# Environment & Secrets
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+*.cert
+*.crt
+credentials.json
+secrets.yml
+
+# Build & Dependencies
+node_modules/
+dist/
+build/
+.next/
+out/
+target/
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+*-debug.log*
+
+# Editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
