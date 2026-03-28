@@ -1,0 +1,8 @@
+{
+  "name": "the-time",
+  "version": "1.0.0",
+  "description": "AUTOMATISER LE TEMPS Grâce à l'ia",
+  "scripts": {
+    "audit": "pnpm audit"
+  }
+}
