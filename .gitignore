@@ -1,0 +1,11 @@
+# Security: Prevent leaking secrets and environment variables
+.env*
+!.env.example
+
+# Node.js dependencies
+node_modules/
+pnpm-debug.log*
+
+# System and OS noise
+.DS_Store
+Thumbs.db
