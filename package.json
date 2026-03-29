@@ -1,0 +1,13 @@
+{
+  "name": "the-time",
+  "version": "1.0.0",
+  "description": "AUTOMATISER LE TEMPS Grâce à l'IA",
+  "scripts": {
+    "audit": "pnpm audit",
+    "lint": "echo 'No linting needed for documentation-only repo' && exit 0",
+    "test": "echo 'No tests needed for documentation-only repo' && exit 0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
