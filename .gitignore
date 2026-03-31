@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Secrets and Environment Variables
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.cert
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+pnpm-debug.log*
+
+# Build and Temp
+dist/
+build/
+.temp/
+.cache/
