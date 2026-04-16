@@ -1,0 +1,27 @@
+# Secrets
+.env
+.env.*
+secrets.json
+*.key
+*.pem
+*.cert
+.secret*
+
+# Dependencies
+node_modules/
+jspm_packages/
+pnpm-debug.log*
+
+# Build and Logs
+dist/
+build/
+out/
+.next/
+.nuxt/
+*.log
+*.sqlite
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
