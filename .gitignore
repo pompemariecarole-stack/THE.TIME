@@ -1,0 +1,34 @@
+# Secrets and sensitive files
+.env*
+secrets.json
+*.key
+*.pem
+*.cert
+.secret*
+credentials.json
+
+# Dependencies
+node_modules/
+jspm_packages/
+pnpm-debug.log*
+
+# Build and artifacts
+dist/
+build/
+out/
+.next/
+.nuxt/
+*.log
+*.sqlite
+.cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
