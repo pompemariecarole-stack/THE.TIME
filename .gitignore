@@ -1,0 +1,25 @@
+# Dépendances
+node_modules/
+
+# Build et artefacts
+dist/
+build/
+*.log
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Sécurité : Secrets et Variables d'Environnement
+# On évite le wildcard .env* pour ne pas ignorer par erreur des fichiers comme .env.example
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Intégrité des dépendances
+# On suit explicitement les lockfiles pour garantir la reproductibilité et la sécurité
+!pnpm-lock.yaml
+!package-lock.json
+!yarn.lock
