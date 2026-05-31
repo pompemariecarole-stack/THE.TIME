@@ -1,0 +1,25 @@
+# Sécurité : Protection des secrets et fichiers sensibles
+
+# Secrets et variables d'environnement
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Dépendances
+node_modules/
+
+# Artefacts de build
+dist/
+build/
+*.log
+
+# Fichiers OS
+.DS_Store
+Thumbs.db
+
+# Intégrité des dépendances (NE PAS IGNORER)
+!pnpm-lock.yaml
+!package-lock.json
+!yarn.lock
