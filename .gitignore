@@ -1,0 +1,23 @@
+# Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Dépendances
+node_modules/
+
+# Artefacts de build
+dist/
+build/
+*.log
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Lockfiles (Explicitement inclus pour la traçabilité)
+!pnpm-lock.yaml
+!package-lock.json
+!yarn.lock
