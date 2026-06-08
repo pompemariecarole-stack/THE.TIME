@@ -1,0 +1,22 @@
+# Dépendances
+node_modules/
+.pnpm-debug.log*
+
+# Environnement (SÉCURITÉ : Ne jamais commiter ces fichiers)
+.env
+.env.*
+!.env.example
+
+# Build
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
