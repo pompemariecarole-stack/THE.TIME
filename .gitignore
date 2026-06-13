@@ -1,0 +1,20 @@
+# Dépendances
+node_modules/
+
+# Environnement
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Construction
+dist/
+build/
+
+# IDE et Éditeurs
+.vscode/
+.idea/
+
+# Système
+.DS_Store
