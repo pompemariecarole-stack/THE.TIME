@@ -1,0 +1,16 @@
+# Dépendances
+node_modules/
+
+# Environnement
+.env
+.env.*
+!.env.example
+
+# Build
+dist/
+build/
+
+# IDE et OS
+.vscode/
+.idea/
+.DS_Store
