@@ -1,0 +1,19 @@
+# Configuration de sécurité .gitignore
+
+# Dépendances
+node_modules/
+
+# Environnement (Ne jamais commettre de secrets)
+.env*
+!.env.example
+
+# Build
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
