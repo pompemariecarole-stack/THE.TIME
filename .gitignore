@@ -1,0 +1,17 @@
+# Dépendances
+node_modules/
+
+# Environnement (exclure les secrets, garder l'exemple)
+.env*
+!.env.example
+
+# Artefacts de build
+dist/
+build/
+
+# Paramètres d'IDE
+.vscode/
+.idea/
+
+# Fichiers système
+.DS_Store
