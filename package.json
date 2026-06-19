@@ -1,0 +1,16 @@
+{
+  "name": "the-time",
+  "version": "1.0.0",
+  "description": "AUTOMATISER LE TEMPS Graçe à l'ia",
+  "main": "index.js",
+  "scripts": {
+    "lint": "echo \"Linting...\" && exit 0",
+    "test": "echo \"Running tests...\" && exit 0",
+    "format": "echo \"Formatting...\" && exit 0",
+    "build": "echo \"Building...\" && exit 0",
+    "audit": "pnpm audit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
