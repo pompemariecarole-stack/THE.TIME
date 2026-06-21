@@ -1,0 +1,20 @@
+{
+  "name": "the-time",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Simplifier la gestion du temps et la productivité grâce à l'automatisation par l'IA des tâches de planification répétitives.",
+  "scripts": {
+    "lint": "echo \"Linting...\" && exit 0",
+    "test": "echo \"Testing...\" && exit 0",
+    "format": "echo \"Formatting...\" && exit 0",
+    "build": "echo \"Building...\" && exit 0",
+    "audit": "pnpm audit"
+  },
+  "keywords": [
+    "time-management",
+    "ai",
+    "productivity"
+  ],
+  "author": "",
+  "license": "ISC"
+}
