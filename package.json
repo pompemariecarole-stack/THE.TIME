@@ -1,0 +1,12 @@
+{
+  "name": "the-time",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "lint": "echo 'No lint command configured'",
+    "test": "echo 'No test command configured'",
+    "format": "echo 'No format command configured'",
+    "build": "echo 'No build command configured'",
+    "audit": "pnpm audit"
+  }
+}
