@@ -1,0 +1,16 @@
+# Security: Prevent leaking secrets and environment variables
+.env*
+!.env.example
+
+# Node.js dependencies
+node_modules/
+pnpm-debug.log*
+
+# Build artifacts
+dist/
+build/
+
+# System and OS noise
+.DS_Store
+Thumbs.db
+*.log
