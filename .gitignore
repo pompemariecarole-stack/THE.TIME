@@ -1,0 +1,16 @@
+# Node.js
+node_modules/
+pnpm-debug.log*
+
+# Production
+dist/
+build/
+
+# Misc
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment
+.env*
+!.env.example
