@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+pnpm-debug.log*
+
+# Build artifacts
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files
+.env*
+!.env.example
